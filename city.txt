@@ -1,0 +1,48 @@
+
+LOCATIONS
+City Center,Commercial
+Central Hospital,Hospital
+University,Education
+Airport,Transport
+Main Market,Commercial
+Railway Station,Transport
+Fire Station,Fire Station
+Police Station,Police
+Bus Terminal,Transport
+Industrial Area,Industrial
+Residential Area,Residential
+Shopping Mall,Commercial
+Sports Complex,Recreation
+Government Office,Government
+Public Park,Recreation
+
+ROADS
+City Center,Central Hospital,4
+City Center,University,5
+City Center,Main Market,3
+City Center,Railway Station,6
+Central Hospital,Fire Station,4
+Central Hospital,Police Station,5
+Central Hospital,University,3
+University,Airport,8
+University,Residential Area,4
+University,Shopping Mall,6
+Airport,Bus Terminal,5
+Airport,Industrial Area,7
+Main Market,Railway Station,3
+Main Market,Shopping Mall,2
+Main Market,Government Office,5
+Railway Station,Bus Terminal,3
+Railway Station,Government Office,6
+Fire Station,Police Station,2
+Fire Station,Residential Area,5
+Police Station,Government Office,3
+Bus Terminal,Industrial Area,4
+Bus Terminal,Sports Complex,5
+Industrial Area,Residential Area,6
+Industrial Area,Sports Complex,3
+Residential Area,Shopping Mall,4
+Residential Area,Public Park,5
+Shopping Mall,Sports Complex,3
+Sports Complex,Public Park,2
+Government Office,Public Park,7
